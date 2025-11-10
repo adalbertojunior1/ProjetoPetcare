@@ -1,0 +1,15 @@
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\bin\Debug\ProjetoPetcare.exe.config
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\bin\Debug\ProjetoPetcare.exe
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\bin\Debug\ProjetoPetcare.pdb
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.csproj.AssemblyReference.cache
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.frmAnimal.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.frmCliente.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.Login.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.frmMenuPrincipal.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.Properties.Resources.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.frmVeterinario.resources
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.csproj.GenerateResource.cache
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.csproj.CoreCompileInputs.cache
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.exe
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.pdb
+C:\Users\Adalberto Junior\Source\Repos\ProjetoPetcare\ProjetoPetcare\obj\Debug\ProjetoPetcare.exe.config
